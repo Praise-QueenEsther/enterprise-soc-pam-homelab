@@ -18,7 +18,7 @@ A virtualized enterprise network security lab designed to simulate real-world pe
 
             |                   |                   |
      [ LAN Segment ]     [ DMZ Segment ]    [ Security / Mgmt ]
-      10.10.10.0/24       10.10.20.0/24        10.10.30.0/24
+     172.16.16.0/24       10.10.20.0/24        10.10.58.0/24
 
             |                   |                   |
    +--------+--------+   +------+------+   +--------+--------+
@@ -28,6 +28,7 @@ A virtualized enterprise network security lab designed to simulate real-world pe
    | Endpoints (EDR) |   |             |   | PAM360 / FortiPAM|
    +-----------------+   +-------------+   +-----------------+
 ```
+
 
 ## 🔐 Key Security Controls Implemented
 - Perimeter & Segmentation: Firewall policies enforcing strict least-privilege traffic rules between LAN, DMZ, and Management zones, alongside Intrusion Prevention System (IPS) inspection.
