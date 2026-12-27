@@ -38,3 +38,18 @@ A virtualized enterprise network security lab designed to simulate real-world pe
 
 ## Purpose & Community Impact
 Built to test enterprise security architectures safely without costly cloud subscriptions, and used as a hands-on blueprint for mentoring aspiring Nigerian cybersecurity engineers transitioning from non-computing backgrounds.
+
+
+## Lab Implementation Previews
+
+### 1. Multi-Zone Network Segmentation & DHCP Scopes (Sophos Firewall)
+![Sophos Firewall Segmentation](sophos-dhcp-segmentation.png)
+
+### 2. Privileged Access Management (PAM360) Session Auditing
+![PAM360 Managed Sessions](pam360-recorded-sessions.png)
+
+### 3. Recorded Privileged SSH Session into FortiGate-Lab
+![FortiGate PAM SSH Session](fortigate-pam-ssh-session.png)
+
+### 4. Windows Server 2022 Active Directory (`estherslab.com`)
+![Windows Server Active Directory](active-directory-estherslab.png)
