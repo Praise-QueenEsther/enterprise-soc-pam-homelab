@@ -30,7 +30,7 @@ A virtualized enterprise network security lab designed to simulate real-world pe
 ```
 
 ## 🔐 Key Security Controls Implemented
-- Perimeter & Segmentation:** Firewall policies enforcing strict least-privilege traffic rules between LAN, DMZ, and Management zones, alongside Intrusion Prevention System (IPS) inspection.
+- Perimeter & Segmentation: Firewall policies enforcing strict least-privilege traffic rules between LAN, DMZ, and Management zones, alongside Intrusion Prevention System (IPS) inspection.
 - Identity & Access Management: Windows Server Active Directory domain controller configured with role-based access control (RBAC) and Group Policy Objects (GPOs).
 - Endpoint & Threat Detection: Sophos Endpoint Detection & Response (EDR) integrated with centralized log forwarding to Wazuh SIEM for alert correlation and triage.
 - Privileged Access Management (PAM): Privileged session recording, credential vaulting, and just-in-time admin elevation tested using ManageEngine PAM360 connected to a FortiGate virtual firewall.
